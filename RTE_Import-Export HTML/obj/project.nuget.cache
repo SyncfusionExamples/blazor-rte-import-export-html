@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "dgSpecHash": "5rt/s3oX3Fc=",
+  "success": true,
+  "projectFilePath": "/workspace/blazor-rte-import-export-html/RTE_Import-Export HTML/RTE_Import_Export.csproj",
+  "expectedPackageFiles": [
+    "/root/.nuget/packages/microsoft.aspnetcore.app.internal.assets/10.0.16/microsoft.aspnetcore.app.internal.assets.10.0.16.nupkg.sha512",
+    "/root/.nuget/packages/syncfusion.blazor.buttons/35.2.17/syncfusion.blazor.buttons.35.2.17.nupkg.sha512",
+    "/root/.nuget/packages/syncfusion.blazor.core/35.2.17/syncfusion.blazor.core.35.2.17.nupkg.sha512",
+    "/root/.nuget/packages/syncfusion.blazor.data/35.2.17/syncfusion.blazor.data.35.2.17.nupkg.sha512",
+    "/root/.nuget/packages/syncfusion.blazor.dropdowns/35.2.17/syncfusion.blazor.dropdowns.35.2.17.nupkg.sha512",
+    "/root/.nuget/packages/syncfusion.blazor.inputs/35.2.17/syncfusion.blazor.inputs.35.2.17.nupkg.sha512",
+    "/root/.nuget/packages/syncfusion.blazor.lists/35.2.17/syncfusion.blazor.lists.35.2.17.nupkg.sha512",
+    "/root/.nuget/packages/syncfusion.blazor.navigations/35.2.17/syncfusion.blazor.navigations.35.2.17.nupkg.sha512",
+    "/root/.nuget/packages/syncfusion.blazor.notifications/35.2.17/syncfusion.blazor.notifications.35.2.17.nupkg.sha512",
+    "/root/.nuget/packages/syncfusion.blazor.popups/35.2.17/syncfusion.blazor.popups.35.2.17.nupkg.sha512",
+    "/root/.nuget/packages/syncfusion.blazor.richtexteditor/35.2.17/syncfusion.blazor.richtexteditor.35.2.17.nupkg.sha512",
+    "/root/.nuget/packages/syncfusion.blazor.spinner/35.2.17/syncfusion.blazor.spinner.35.2.17.nupkg.sha512",
+    "/root/.nuget/packages/syncfusion.blazor.splitbuttons/35.2.17/syncfusion.blazor.splitbuttons.35.2.17.nupkg.sha512",
+    "/root/.nuget/packages/syncfusion.blazor.themes/35.2.17/syncfusion.blazor.themes.35.2.17.nupkg.sha512",
+    "/root/.nuget/packages/syncfusion.compression.net.core/35.2.17/syncfusion.compression.net.core.35.2.17.nupkg.sha512",
+    "/root/.nuget/packages/syncfusion.docio.net.core/35.2.17/syncfusion.docio.net.core.35.2.17.nupkg.sha512",
+    "/root/.nuget/packages/syncfusion.licensing/35.2.17/syncfusion.licensing.35.2.17.nupkg.sha512",
+    "/root/.nuget/packages/syncfusion.markdown/35.2.17/syncfusion.markdown.35.2.17.nupkg.sha512",
+    "/root/.nuget/packages/syncfusion.officechart.net.core/35.2.17/syncfusion.officechart.net.core.35.2.17.nupkg.sha512",
+    "/root/.nuget/packages/syncfusion.telemetry/35.2.17/syncfusion.telemetry.35.2.17.nupkg.sha512",
+    "/root/.nuget/packages/system.formats.asn1/11.0.0/system.formats.asn1.11.0.0.nupkg.sha512",
+    "/root/.nuget/packages/system.security.cryptography.pkcs/11.0.0/system.security.cryptography.pkcs.11.0.0.nupkg.sha512",
+    "/root/.nuget/packages/system.security.cryptography.xml/11.0.0/system.security.cryptography.xml.11.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
