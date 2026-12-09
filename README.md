@@ -1,28 +1,57 @@
-# Blazor Rich Text Editor — Import/Export
+# Blazor Rich Text Editor - Import/Export
 
-This sample demonstrates importing/exporting HTML with the Syncfusion Blazor Rich Text Editor and shows a simple image-upload flow where the client adds authentication data before uploading.
+This sample demonstrates importing/exporting HTML with the Syncfusion [Blazor Rich Text Editor](https://www.syncfusion.com/rich-text-editor-sdk/blazor-rich-text-editor) and shows a simple image-upload flow where the client adds authentication data before uploading.
 
 ## Overview
 
 - Import and export HTML content with the Rich Text Editor.
 - Send images from the editor to a server endpoint and include custom form data (for example an auth token and user id) before upload.
 
+## Features
+
+- **HTML import support** - Demonstrates how to import HTML files and load their content into the Rich Text Editor.
+- **HTML export functionality** - Enables users to export Rich Text Editor content as HTML for storage, sharing, or reuse.
+- **Rich content preservation** - Maintains text formatting, headings, lists, tables, images, and other HTML elements during import and export operations.
+- **File-based content management** - Supports loading existing HTML documents and saving edited content back to HTML format.
+- **Seamless editing eExperience** - Allows users to edit imported HTML content using the Rich Text Editor's built-in formatting tools.
+- **Content portability** - Facilitates the exchange of content between web applications, content management systems, and external HTML documents.
+- **Round-trip HTML processing** - Demonstrates a complete workflow for importing, editing, and exporting HTML content without losing structure.
+- **Document ,igration support** - Simplifies the process of moving HTML-based content into modern web authoring applications.
+- **Syncfusion Rich Text Editor integration** - Showcases HTML import and export capabilities available in the Syncfusion Blazor Rich Text Editor component.
+
 ## Prerequisites
 
-- .NET 8.0 SDK
-- Visual Studio 2022+ or VS Code
-- Syncfusion Blazor packages (a license may be required)
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## Quick setup
+## How to run the project
+
+**Visual Studio 2026**:
+
+* Checkout this project to a location in your disk.
+* Open the project (`RTE_Import_Export.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
+
+**Visual Studio Code**:
+
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the (`RTE_Import_Export.csproj`) file is located.
+* Restore the project dependencies:
 
 ```bash
-git clone https://github.com/SyncfusionExamples/Blazor-RTE-Import-Export-HTML.git
-cd Blazor-RTE-Import-Export-HTML
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
-Or open `RichTextEditor.sln` in Visual Studio and press F5.
+Open the URL displayed in the terminal after the application starts.
 
 ## Usage (image upload with auth)
 
@@ -43,9 +72,12 @@ Keep in mind this example uses a static `authToken` string for demonstration —
 
 This sample is provided for demonstration purposes. For issues, open an issue in the repository.
 
-## See also
+## References
 
-- [Online examples](https://blazor.syncfusion.com/demos/rich-text-editor/overview?theme=fluent2)
-- [Documentation](https://blazor.syncfusion.com/documentation/rich-text-editor/getting-started-webapp)
+- **Documentation**: https://help.syncfusion.com/rich-text-editor-sdk/blazor/rich-text-editor/import-export
 
->Looking for the full Blazor Rich Text Editor component overview, features, pricing, and documentation? Visit the [Blazor Rich Text Editor](https://www.syncfusion.com/blazor-components/blazor-rich-text-editor) page.
+- **Online examples**:
+    - https://blazor.syncfusion.com/demos/rich-text-editor/import-word?theme=fluent2
+    - https://blazor.syncfusion.com/demos/rich-text-editor/export-word?theme=fluent2
+
+>Looking for the full Blazor Rich Text Editor component overview, features, pricing, and documentation? Visit the [Blazor Rich Text Editor](https://www.syncfusion.com/rich-text-editor-sdk/blazor-rich-text-editor) page.

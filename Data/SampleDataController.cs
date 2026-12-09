@@ -1,4 +1,4 @@
-﻿using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Mvc;
 using System.Text.RegularExpressions;
 
 namespace RTE_Import_Export.Data
@@ -31,7 +31,7 @@ namespace RTE_Import_Export.Data
 
                 string sanitizeString = SanitizeHtmlString(extract);
 
-                Response.Headers.Add("rtevalue", sanitizeString);
+                Response.Headers.Append("rtevalue", sanitizeString);
             }
         }
 

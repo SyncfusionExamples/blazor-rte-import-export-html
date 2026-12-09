@@ -1,9 +1,6 @@
-﻿@page "/"
+@page "/"
 
 @using Syncfusion.Blazor.RichTextEditor
-@using Syncfusion.Blazor.Buttons
-@using Syncfusion.DocIO
-@using Syncfusion.DocIO.DLS
 
 <SfRichTextEditor @bind-Value="htmlString" EnableXhtml="true">
 	<RichTextEditorToolbarSettings Items="Tools">
@@ -50,7 +47,15 @@
     }
 
     .e-import .e-upload-browse-btn::before {
-        content: '\e726';
+        content: '\e77a';
+        color: #fff;
+    }
+
+    .e-richtexteditor .e-rte-toolbar .e-btn.e-icons.e-export,
+    .e-import.e-upload .e-upload-browse-btn {
+        background-color: #6c757d;
+        border-color: #6c757d;
+        color: #fff;
     }
 </style>
 
